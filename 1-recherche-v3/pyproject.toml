@@ -9,7 +9,7 @@ readme = "README.md"
 [tool.poetry.dependencies]
 python = ">=3.10, <3.11"
 lle = { git = "https://github.com/yamoling/lle.git" }
-pytest = "^7.4.1"
+pytest = "^9.0.3"
 
 
 [tool.pytest.ini_options]
